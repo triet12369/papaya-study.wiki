@@ -2,7 +2,6 @@
 
 ![Object hierarchy](https://github.com/rii-mango/Papaya/raw/master/docs/images/uml.png)
 
-**Pipeline**
 --------------------------------------
 
 Papaya instance control: `/main.js`
