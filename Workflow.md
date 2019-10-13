@@ -1,4 +1,24 @@
-Workflow
+**Workflow**
+
+![Object hierarchy](https://github.com/rii-mango/Papaya/raw/master/docs/images/uml.png)
+
+**Pipeline**
+--------------------------------------
+
+Papaya instance control: `/main.js`
+
+Constants: `/constant.js`
+
+--------------------------------------
+- `/core`: 
+    - `/coordinate.js`:
+    - `/point.js`:
+- `/example`: contains example data, including images, surface, atlas
+- `/surface`:
+- `/ui`:
+- `/utilities`:
+- `/viewer`:
+- `/volumes`:
 
 **1. init Papaya instance**
 
