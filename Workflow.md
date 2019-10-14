@@ -19,6 +19,11 @@ Constants: `/constant.js`
 - `/viewer`:
 - `/volumes`:
 
+--------------------------------------
+# [Load images](https://github.com/triet12369/papaya-study/wiki/Workflow---Load-Images)
+
+--------------------------------------
+
 **1. init Papaya instance**
 
 **Summary**
