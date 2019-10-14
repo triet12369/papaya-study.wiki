@@ -6,6 +6,7 @@ Papaya can be built with omitted functionalities, there are 4 possible builds:
 * No DICOM: no DICOM support, JQuery included
 * No JQuery: no JQuery, DICOM support included by Daikon
 * Standard: JQuery and DICOM support
-* Standard with Atlas: like Standard build but includes Atlas support (Tailarach/MNI)
+* Standard with Atlas: like Standard build but includes Atlas support
 
 Local builds: in addition, we can build Papaya to run locally (with embedded images). Images are in Base64 only.
+For our application, I think we should first use the Standard build.
