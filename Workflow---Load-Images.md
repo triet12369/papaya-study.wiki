@@ -1,0 +1,9 @@
+# Load images
+
+1. Input: Image URLs, Base64, Binary
+2. Input type: Array, Example: 
+    - Single image: `["data/myBaseImage.nii.gz"]`
+    - Image with overlay: `["data/myBaseImage.nii.gz", "data/myOverlay.nii.gz"]`
+    - Series: `[["data/series1image1", "data/series1image2"]];`
+3. Call `papaya.viewer.Viewer.prototype.loadImage(refs, forceUrl, forceEncode, forceBinary)` where: `refs` is the input array, `forceUrl, forceEncode, forceBinary` are optional flags to force load an image type.
+4. If there is at least one image loaded prior, call `papaya.viewer.Viewer.prototype.loadOverlay(refs, forceUrl, forceEncode, forceBinary)`, else call `papaya.viewer.Viewer.prototype.loadBaseImage(refs, forceUrl, forceEncode, forceBinary)`
