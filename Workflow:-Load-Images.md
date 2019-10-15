@@ -39,4 +39,14 @@ else call `papaya.viewer.Viewer.prototype.loadBaseImage(refs, forceUrl, forceEnc
 
     **Image data is now stored at `papayaContainer[index].viewer.screenVolumes[index].volume.imageData`.**
 
+7. Possible data types for `imageData` :
+    - `Int8Array`
+    - `Uint8Array`
+    - `Int16Array`
+    - `Uint16Array`
+    - `Int32Array`
+    - `Uint32Array`
+    - `Float32Array`
+    - `Float64Array`
+
     
