@@ -14,9 +14,9 @@ else call `papaya.viewer.Viewer.prototype.loadBaseImage(refs, forceUrl, forceEnc
     - `papaya.volume.Volume.prototype.readEncodedData`
     - `papaya.volume.Volume.prototype.readURLs`
     - `papaya.volume.Volume.prototype.readFiles`
-input Array is split into 4 attributes: `files = input Array`, `fileName = inputArray[0].name`, `compressed`, `fileLength`
+    input Array is split into 4 attributes: `files = input Array`, `fileName = inputArray[0].name`, `compressed`, `fileLength`
  
-set callback onFinishedRead
+    set callback onFinishedRead
 
 6. Call `readNext` functions for each type of data:
 
@@ -25,8 +25,16 @@ set callback onFinishedRead
     - readURLs doesnt have `readNext` method
     - `papaya.volume.Volume.prototype.readNextFile`
 
-Generate a `blob` object using `papaya.utilities.PlatformUtils.makeSlice(inputArray[seriesIndex], start, end);`
+    Generate a `blob` object using `papaya.utilities.PlatformUtils.makeSlice(inputArray[seriesIndex], start, end);`
 
-Using `FileReader`, call `reader.readAsArrayBuffer(blob)`.
+    Using `FileReader`, call `reader.readAsArrayBuffer(blob)`.
 
-Image data is stored in `papaya.volume.Volume.rawData`.
+    Image data is stored in `papaya.volume.Volume.rawData`.
+
+    If images are in an archive (.gz), decompress with `papaya.volume.Volume.prototype.decompress`, call papaya.volume.Volume.prototype.finishedDecompress` after finish decompressing.
+
+    Read header data with `Volume.header.readHeaderData`, inputs: `fileName', `rawData`, `progressMeter`, `dialogHandler`.
+
+    
+
+    
