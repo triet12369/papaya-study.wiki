@@ -2,7 +2,7 @@
 
 Using HTML5 Canvas element.
 
-**Input: `screenVolumes[index].imageData`**
+**Input: `screenVolumes[stackIndex].imageData`**
 
 1. Convert to `ImageData` object of Canvas: https://developer.mozilla.org/en-US/docs/Web/API/ImageData
     - In Papaya, this object is handled at `/viewer/screenslice.js`, `imageDataDraw`
