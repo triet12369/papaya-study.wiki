@@ -35,6 +35,8 @@ else call `papaya.viewer.Viewer.prototype.loadBaseImage(refs, forceUrl, forceEnc
 
     Read header data with `Volume.header.readHeaderData`, inputs: `fileName`, `rawData`, `progressMeter`, `dialogHandler`.
 
-    
+    Read image data with `papaya.volume.ImageData.readFileData`, inputs: `header`, `imageData` object.
+
+    *Image data is now stored at `papayaContainer[index].viewer.screenVolumes[index].volume.imageData`.*
 
     
