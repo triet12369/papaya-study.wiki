@@ -33,7 +33,7 @@ else call `papaya.viewer.Viewer.prototype.loadBaseImage(refs, forceUrl, forceEnc
 
     If images are in an archive (.gz), decompress with `papaya.volume.Volume.prototype.decompress`, call papaya.volume.Volume.prototype.finishedDecompress` after finish decompressing.
 
-    Read header data with `Volume.header.readHeaderData`, inputs: `fileName', `rawData`, `progressMeter`, `dialogHandler`.
+    Read header data with `Volume.header.readHeaderData`, inputs: `fileName`, `rawData`, `progressMeter`, `dialogHandler`.
 
     
 
