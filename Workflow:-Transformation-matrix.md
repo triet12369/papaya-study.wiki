@@ -20,4 +20,5 @@ Types of matrices:
     - Rotation matrix
 
 # MPR
+Input: `centerX`, `centerY`, `centerZ`, `rotX`, `rotY`, `rotZ`
 `papaya.volume.Transform.prototype.updateImageMat`
