@@ -4,7 +4,7 @@ Access image data at: `papayaContainers[0].viewer.screenVolumes[0].volume.imageD
 
 `imageData` child components:
    
-    - `data`: contains image pixel data, `size = (xDims * yDims + xDims) * 4`
+    - `data`: contains image pixel data, `size = (xDims * yDims) * maxSeriesLength`
 
     - `pad`: boolean
 
