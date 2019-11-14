@@ -4,4 +4,4 @@ Welcome to the papaya-study wiki!
 
 **2. Get image data**
 
-**3. API**
+[**3. API**](https://github.com/triet12369/papaya-study/wiki/API)
